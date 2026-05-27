@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sabores de Italia</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    header{
+      background:#b22222;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:40px;
+    }
+
+    nav{
+      background:#222;
+      padding:15px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-size:18px;
+    }
+
+    nav a:hover{
+      color:#ffcc00;
+    }
+
+    .hero{
+      height:300px;
+      background:url('https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1200') center/cover;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      text-shadow:2px 2px 5px black;
+      font-size:40px;
+      font-weight:bold;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:40px auto;
+    }
+
+    .foods{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.03);
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card h2{
+      color:#b22222;
+      margin-bottom:10px;
+    }
+
+    .btn{
+      margin-top:15px;
+      padding:10px 15px;
+      border:none;
+      background:#b22222;
+      color:white;
+      cursor:pointer;
+      border-radius:8px;
+      font-size:16px;
+    }
+
+    .btn:hover{
+      background:#ff4500;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    #mensaje{
+      text-align:center;
+      margin-top:20px;
+      font-size:22px;
+      color:#b22222;
+      font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🍝 Sabores de Italia</h1>
+    <p>Las mejores comidas italianas</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Menú</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <section class="hero">
+    Bienvenido a la cocina italiana 🇮🇹
+  </section>
+
+  <div class="container">
+
+    <div class="foods">
+
+      <!-- Pizza -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1548365328-9f547fb0953b?q=80&w=1200" alt="Pizza">
+        <div class="card-content">
+          <h2>Pizza Italiana</h2>
+          <p>Deliciosa pizza artesanal con queso mozzarella y salsa italiana.</p>
+          <button class="btn" onclick="mostrarMensaje('Pizza')">Ordenar</button>
+        </div>
+      </div>
+
+      <!-- Pasta -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=1200" alt="Pasta">
+        <div class="card-content">
+          <h2>Pasta Alfredo</h2>
+          <p>Exquisita pasta cremosa preparada con receta tradicional italiana.</p>
+          <button class="btn" onclick="mostrarMensaje('Pasta Alfredo')">Ordenar</button>
+        </div>
+      </div>
+
+      <!-- Lasagna -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1619895092538-128341789043?q=80&w=1200" alt="Lasagna">
+        <div class="card-content">
+          <h2>Lasaña</h2>
+          <p>Capas de pasta, carne y queso horneadas al estilo italiano.</p>
+          <button class="btn" onclick="mostrarMensaje('Lasaña')">Ordenar</button>
+        </div>
+      </div>
+
+    </div>
+
+    <div id="mensaje"></div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Sabores de Italia | Página creada con HTML, CSS y JS</p>
+  </footer>
+
+  <script>
+    function mostrarMensaje(comida){
+      document.getElementById("mensaje").innerHTML =
+      "✅ Has ordenado: " + comida;
+    }
+  </script>
+
+</body>
+</html>
